@@ -1,0 +1,12 @@
+function mostrarLogin(tipo){
+  document.getElementById("login-profissional").style.display = (tipo === "profissional") ? "block" : "none";
+  document.getElementById("login-paciente").style.display = (tipo === "paciente") ? "block" : "none";
+}
+
+function entrar(tipo){
+  if(tipo === "profissional"){
+    window.location.href = "profissional.html";
+  } else {
+    window.location.href = "paciente.html";
+  }
+}

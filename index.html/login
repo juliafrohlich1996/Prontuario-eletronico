@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Prontuário Eletrônico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h1>Prontuário Eletrônico</h1>
+    <p>Sistema de Gestão de Saúde</p>
+
+    <div class="tabs">
+      <button onclick="mostrarLogin('profissional')">Profissional</button>
+      <button onclick="mostrarLogin('paciente')">Paciente</button>
+    </div>
+
+    <div id="login-profissional" class="login-form">
+      <h2>Acesso Profissional</h2>
+      <input type="email" placeholder="seu@email.com">
+      <input type="password" placeholder="Senha">
+      <button onclick="entrar('profissional')">Entrar como Profissional</button>
+    </div>
+
+    <div id="login-paciente" class="login-form" style="display:none;">
+      <h2>Acesso Paciente</h2>
+      <input type="email" placeholder="seu@email.com">
+      <input type="password" placeholder="Senha">
+      <button onclick="entrar('paciente')">Entrar como Paciente</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

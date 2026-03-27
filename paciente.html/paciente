@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Área do Paciente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dashboard Paciente</h1>
+    <nav>
+      <a href="index.html">Sair</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Consultas Agendadas</h2>
+    <p>Consulta com Dr. Carlos - 10/04/2026</p>
+
+    <h2>Cartão de Vacinação</h2>
+    <ul>
+      <li>COVID-19 - 2 doses</li>
+      <li>Influenza - 2025</li>
+      <li>Hepatite B - Completo</li>
+    </ul>
+
+    <h2>Lembretes de Medicamentos</h2>
+    <p>Tomar Losartana - 1x ao dia</p>
+  </main>
+</body>
+</html>
